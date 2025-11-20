@@ -1,0 +1,13 @@
+# Disk Scheduling Algorithms - Requirements
+# This project uses only Python standard library
+# No external dependencies required
+
+# Python 3.6+ required
+# Standard library modules used:
+# - typing (for type hints)
+# - copy (for deep copying)
+
+# Optional: For future enhancements
+# matplotlib>=3.5.0  # For advanced visualizations
+# numpy>=1.21.0      # For numerical computations
+
